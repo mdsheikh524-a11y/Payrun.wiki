@@ -4,7 +4,7 @@ That’s where AI resume screening comes in — a powerful, affordable solution 
 
 With AI-driven hiring tools, small business owners can save time, reduce costs, and make smarter hiring decisions — all without needing a full HR department. Let’s explore how this technology can make a big impact for small teams.
 
-The Hiring Challenges Small Businesses Face
+## The Hiring Challenges Small Businesses Face
 
 Small businesses face unique obstacles when it comes to recruitment.
 
@@ -22,7 +22,7 @@ Hiring mistakes can be costly — not only financially, but also in terms of tea
 
 These challenges make efficient, accurate hiring essential — and that’s exactly what AI resume screening helps deliver.
 
-What Is AI Resume Screening?
+## What Is AI Resume Screening?
 
 AI resume screening uses artificial intelligence to automatically evaluate resumes, extract key data, and rank candidates based on how well they match your job requirements.
 
@@ -30,7 +30,7 @@ It’s like having a digital assistant that never sleeps — one that quickly so
 
 For small businesses, this means getting enterprise-level hiring power at a fraction of the cost.
 
-Key Benefits of AI Resume Screening for Small Businesses
+## Key Benefits of AI Resume Screening for Small Businesses
 1. Saves Precious Time
 
 Hiring manually can take days or weeks. AI cuts that down to hours.
@@ -61,7 +61,7 @@ Whether you’re hiring for one position or ten, AI resume screening scales with
 
 Nothing frustrates job seekers more than waiting weeks for a response. With AI screening, candidates receive faster updates and decisions, improving your employer brand and increasing the likelihood of attracting top talent.
 
-Real-World Example: A Small Business Success Story
+## Real-World Example: A Small Business Success Story
 
 Imagine a small digital marketing agency with just 15 employees. Each time they posted a job, they received over 300 applications — too many for one person to review manually.
 
@@ -93,7 +93,7 @@ For small businesses without an ATS, some AI platforms even offer built-in dashb
 
 The goal is simplicity — so you can spend less time on admin and more time building your business.
 
-Overcoming Common Concerns
+## Overcoming Common Concerns
 
 Some small business owners worry that AI might be too expensive or too technical. Fortunately, modern AI tools are built with affordability and ease of use in mind.
 
@@ -107,7 +107,7 @@ Cloud-based systems: Access your hiring tools from anywhere.
 
 And unlike older recruitment methods, AI tools continuously learn and improve over time — becoming more accurate with every hire.
 
-Why Now Is the Time to Adopt AI
+## Why Now Is the Time to Adopt AI
 
 In today’s competitive job market, speed and accuracy are everything. Waiting weeks to fill positions can mean losing great candidates to faster-moving competitors.
 
@@ -116,7 +116,7 @@ By adopting [AI resume screening](https://payrun.app/ai-resume-screening)
 
 You don’t need to be a tech expert or have a large HR department to benefit. All it takes is a willingness to embrace smarter tools that simplify your hiring process.
 
-Final Thoughts
+## Final Thoughts
 
 For small businesses, every hire matters. The right employee can drive growth, while the wrong one can set you back. AI resume screening gives small teams the power to make faster, smarter, and fairer hiring decisions — even with limited resources.
 
